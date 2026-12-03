@@ -37,6 +37,7 @@ members = [
     "examples/text_selection",
     "examples/touch_selection",
     "examples/table_in_scrollable",
+    "examples/scroll_clamp",
     "examples/markdown_table",
     "examples/ai_recipes",
     "examples/speech",
@@ -185,6 +186,10 @@ cap-std = { opt-level = 3 }
 # Stripping the symbol table costs no build time and removes about a quarter of
 # a release binary (`gpui-shell`: 106 MB to 78 MB on Linux x86_64).
 [profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
 strip = "symbols"
 
 [workspace.metadata.typos]

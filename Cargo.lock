@@ -2913,6 +2913,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "example-scroll-clamp"
+version = "0.9.0"
+dependencies = [
+ "gpui-kit",
+]
+
+[[package]]
 name = "example-stream-markdown"
 version = "0.11.0"
 dependencies = [
